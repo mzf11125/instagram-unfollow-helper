@@ -1,0 +1,11 @@
+# Personal data. Never commit any of it.
+data/
+export/
+*.zip
+*.json
+keep.txt
+out*.html
+out*.csv
+progress*.txt
+__pycache__/
+*.pyc
