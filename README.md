@@ -4,6 +4,16 @@ This tool finds the accounts you follow that do not follow you back. It works of
 
 It sorts the accounts and gives you a page to work through. **You press Unfollow yourself.** The tool does not log in to Instagram, open pages for you or unfollow anyone.
 
+## Warning: use this at your own risk
+
+- **We do not condone automated unfollowing.** Do not use this tool with bots, scripts, browser extensions or AI agents that press Unfollow for you. Instagram does not allow it.
+- **You are responsible for your own account.** Instagram can limit, lock or disable an account, even when you unfollow by hand. We cannot restore it, and we accept no responsibility for any loss.
+- **Go slowly.** When you unfollow by hand, look at each profile and leave about 30 to 60 seconds between accounts. Start with 10 accounts and then take a break.
+- **Stop at the first warning.** If Instagram shows "Try again later" or any other message, stop for at least one or two days.
+- **A slow pace is not a guarantee.** Instagram does not publish its exact limits, and they can change.
+
+This project is not connected to, approved by or supported by Instagram or Meta.
+
 ## Quick start
 
 New here? Follow [TUTORIAL.md](TUTORIAL.md) from start to finish.
