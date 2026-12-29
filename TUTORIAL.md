@@ -2,6 +2,8 @@
 
 This takes you from the export to your first batch. The pages in `docs` have more detail.
 
+> **Warning:** use this at your own risk. We do not condone automated unfollowing, and you are responsible for your own account. Read the [full warning](README.md#warning-use-this-at-your-own-risk) first.
+
 ## Step 1: Export your data
 
 1. In Instagram, open **Settings**, **Accounts Center**, **Your information and permissions**, **Export your information**.
@@ -52,7 +54,7 @@ For each account:
 3. To keep the account, press **Keep**.
 4. If you are not sure, press **Skip**.
 
-Start with 10 accounts and take your time. If Instagram shows **Try again later**, stop for at least one or two days.
+Start with 10 accounts and leave about 30 to 60 seconds between them. If Instagram shows **Try again later**, stop for at least one or two days.
 
 ## Step 6: Save your progress
 
