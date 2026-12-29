@@ -50,3 +50,7 @@ New here? Follow [TUTORIAL.md](TUTORIAL.md) from start to finish.
 ## Privacy
 
 Your export contains other people's usernames. Git ignores the `data` folder, the keep list and all results, so they stay on your computer. Do not commit them, even to a private repository.
+
+## Licence
+
+[MIT](LICENSE). You can use, change and share it, and it comes without any warranty.
