@@ -4,6 +4,8 @@
 python3 -I compare.py data/your-export.zip --keep keep.txt --out out.html --batches
 ```
 
+On Windows, write `py` in place of `python3` and `data\your-export.zip` in place of `data/your-export.zip`.
+
 | Option | Meaning |
 |---|---|
 | `--keep keep.txt` | Puts the usernames in this file in **Check first** |

@@ -11,7 +11,7 @@
 
 ## Go slowly
 
-Instagram does not publish a safe number per day, and too many actions in a short time can lead to a limit. Small batches on different days are safer.
+Instagram does not publish a safe number per day, and too many actions in a short time can lead to a limit. Small batches on different days are safer. Leave about 30 to 60 seconds between accounts and use that time to look at the profile.
 
 If Instagram shows **Try again later**, a warning or a login check, stop for that day. Wait at least one or two days before you continue.
 

@@ -2,6 +2,8 @@
 
 | Problem | What to do |
 |---|---|
+| `python3` or `py` is not found | Install Python 3, then close the terminal and open a new one |
+| `compare.py` is not found | Your terminal is in the wrong folder. See Step 0 in the [tutorial](../TUTORIAL.md) |
 | The tool says that the export looks incomplete | Make a new export with **All time** |
 | The tool finds HTML files | Make a new export with **JSON** |
 | A friend who follows you is in the list | Check that the date range was All time. They may also have changed their username. |

@@ -26,7 +26,7 @@ New here? Follow [TUTORIAL.md](TUTORIAL.md) from start to finish.
    cp keep.example.txt keep.txt
    ```
 
-4. Make the lists:
+4. Make the lists (Windows commands are in the [tutorial](TUTORIAL.md)):
 
    ```sh
    python3 -I compare.py data/your-export.zip --keep keep.txt --out out.html --batches
